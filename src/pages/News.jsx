@@ -6,7 +6,7 @@ function News() {
   const [data, setData] = useState([]);
 
   const handleReadData = () => {
-    axios.post("http://localhost:5000/read/New").then((res) => {
+    axios.post("https://booking-backend-dgth.onrender.com/read/New").then((res) => {
       setData(res.data);
     });
   };
@@ -16,7 +16,7 @@ function News() {
   }, []);
 
   const handleDelete = (id) => {
-    axios.delete(`http://localhost:5000/delete/New/${id}`).then(() => {
+    axios.delete(`https://booking-backend-dgth.onrender.com/delete/New/${id}`).then(() => {
       alert("Success delete");
       handleReadData();
     });
@@ -46,7 +46,7 @@ function News() {
                 <td className="py-3 px-4">{index + 1}</td>
                 <td className="py-3 px-4">
                   <img
-                    src={`http://localhost:5000/allImages/${items.prImage}`}
+                    src={`https://booking-backend-dgth.onrender.com/allImages/${items.prImage}`}
                     alt={items.name}
                     className="w-12 h-12 object-cover rounded-md"
                   />

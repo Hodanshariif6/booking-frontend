@@ -16,7 +16,7 @@ function UpdateProduct() {
     const navigate = useNavigate()
 
     const handleReadSingle = () => {
-        axios.get(`http://localhost:5000/readSingle/product/${params.id}`)
+        axios.get(`https://booking-backend-dgth.onrender.com/readSingle/product/${params.id}`)
             .then((res) => {
                 setName(res.data[0].name)
                 setQuantity(res.data[0].quantity)
@@ -38,7 +38,7 @@ function UpdateProduct() {
         formData.append("img", img)
         formData.append("category", category)
 
-        axios.put(`http://localhost:5000/update/product/${params.id}`, formData)
+        axios.put(`https://booking-backend-dgth.onrender.com/update/product/${params.id}`, formData)
             .then(() => {
                 toast.success("Room updated successfully! 🎉")
                 setTimeout(() => {

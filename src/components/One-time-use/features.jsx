@@ -13,7 +13,7 @@ function Features() {
   // Fetch Products by Category
   const handleReadData = () => {
     axios
-      .post("http://localhost:5000/read/product", { category })
+      .post("https://booking-backend-dgth.onrender.com/read/product", { category })
       .then((res) => {
         setData(res.data);
       })

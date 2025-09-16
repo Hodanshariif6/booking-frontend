@@ -6,7 +6,7 @@ function Slidebar() {
     const[topcustomers,setTopCustomers] = useState([]);
 
      const handleTopCustomers =() => {
-        axios.get("http://localhost:5000/getTopCustomer/order").then((res) => {
+        axios.get("https://booking-backend-dgth.onrender.com/getTopCustomer/order").then((res) => {
             setTopCustomers(res.data)
         })
 
@@ -14,7 +14,7 @@ function Slidebar() {
 
 
     const handleGetIncome =() => {
-        axios.get("http://localhost:5000/getIncome/order").then((res) => {
+        axios.get("https://booking-backend-dgth.onrender.com/getIncome/order").then((res) => {
             setTotalIncome(res.data[0].totalIncome)
         })
     }

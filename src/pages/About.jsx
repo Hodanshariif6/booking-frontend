@@ -32,7 +32,7 @@ function About() {
 
   const fetchNews = async () => {
     try {
-      const res = await axios.post("http://localhost:5000/read/New");
+      const res = await axios.post("https://booking-backend-dgth.onrender.com/read/New");
       setNews(res.data);
     } catch (error) {
       console.error("Failed to fetch news:", error);
